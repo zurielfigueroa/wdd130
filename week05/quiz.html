@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple quiz form example">
+    <meta name="author" content="Enan Figueroa">
+    <title>Quiz Form Example</title>
+    <link rel="stylesheet" href="styles/quiz.css">
+</head>
+
+<body>
+    <main>
+        <h1>Quiz Form Example</h1>
+        <form action="#">
+            <fieldset>
+                <legend>Input Fields</legend>
+                <label for="q1"></label><span class="number">1.</span> What does the acronym CSS stand for?</label>
+                <input type="text" name="q1" id="q1" required>
+
+                <label for="q2"><span class="number">2.</span> How are id and class selected in CSS</label>
+                <textarea name="q2" id="q2" rows="5" required></textarea>
+
+                <label for="q3"><span class="number">3.</span> Which of the following is a valid CSS comment?</label>
+                <select name="q3" id="q3">
+                    <option value="0">Choose one...</option>
+                    <option value="1">Comment 1</option>
+                    <option value="2">Comment 2</option>
+                    <option value="3">Comment 3</option>
+                    <option value="4">Comment 4</option>
+                </select>
+
+                <label for="q4"><span class="number">4.</span> What is the bottom margin given this declaration?</label>
+                <p class="code"> Margin: 10px 5px 15px;</p>
+                <input type="text" name="q4" id="q4">
+            </fieldset>
+
+            <button type="submit">Submit Quiz</button>
+        </form>
+    </main>
+</body>
+
+</html>
