@@ -250,14 +250,6 @@ footer p {
 }
 
 .contact-container textarea {
-    width: 100%;
-    padding: 8px;
-    border: 1px solid var(--accent1-color);
-    border-radius: 4px;
-    font-family: var(--body-font);
-}
-
-.contact-container textarea {
     resize: vertical;
 }
 
