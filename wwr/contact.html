@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Chiquitos Rafting</title>
+    <meta name="description" content="Contact Chiquitos Rafting for questions about rafting trips, reservations, and our services.">
+    <meta name="author" content="Enan Figueroa Andrade">
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/wwr-logo.jpeg" alt="A logo with the letters White Water Rafting splashing water with two red rafting paddles">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="company-info">
+            <h1>Chiquitos Rafting</h1>
+            <p> 123 Ruinas de Copan, Copan, Honduras</p>
+            <p><a href="tel:+50497968120">+504 9796-8120</a></p>
+            <p><a href="mailto:chiquitos@rafting.com">chiquitos@rafting.com</a></p>
+        </section>
+
+        <div class="contact-container">
+            <iframe title="Google Maps location of Chiquitos Rafting in Copan Ruinas, Honduras" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5454.367014992205!2d-89.15930596054942!3d14.835362455749618!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f63dcccaea0a391%3A0x57988ba432bf4832!2zQ29ww6FuIFJ1aW5hcywgQ29ww6Fu!5e0!3m2!1ses-419!2shn!4v1796083694522!5m2!1ses-419!2shn" width="400" height="300" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
+
+            <form>
+                <div class="form-item input-row">
+                    <label for="fullname">Name</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required>
+                </div>
+                <div class="form-item input-row">
+                    <label for="e1">Email</label>
+                    <input type="email" id="e1" name="e1" placeholder="Enter your email" required>
+                </div>
+                <fieldset class="form-item message-row">
+                    <legend>Message Purpose</legend>
+                    <div class="radio-options">
+                        <div>
+                            <input type="radio" id="general" name="purpose" value="general" required>
+                            <label for="general">General Inquiry</label>
+                        </div>
+
+                        <div>
+                            <input type="radio" id="reservation" name="purpose" value="reservation" required>
+                            <label for="reservation">Reservation Question</label>
+                        </div>
+
+                        <div>
+                            <input type="radio" id="suggestion" name="purpose" value="suggestion" required>
+                            <label for="suggestion">Website Suggestion</label>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <div class="form-item">
+                    <label for="message">Message</label>
+                    <textarea name="message" id="message" rows="5" placeholder="Type here..." required></textarea>
+                </div>
+
+                <div class="form-item newsletter-row">
+                    <input type="checkbox" id="subscribe" name="subscribe">
+                    <label for="subscribe">Please subscribe me to the monthly newsletter</label>
+                </div>
+
+                <button type="submit">Get in Touch!</button>
+            </form>
+        </div>
+
+        <section class="employees">
+            <h2>We Are Here to Serve You</h2>
+            <div class="employee-profiles">
+                <figure>
+                    <img src="images/miguel-instructor.jpg" alt="Rafting instructor Miguel paddling through river rapids">
+                    <figcaption> Miguel Lainez - Instructor</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/juan-boss.jpg" alt="CEO Juan wearing a blue suit in his office">
+                    <figcaption>Juan Ramirez - CEO</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/ana-employee.jpg" alt="Logistics coordinator Ana answering a customer call">
+                    <figcaption>Ana de Leon - Logistics</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>
+            ©️ 2026 • Enan Figueroa Andrade • Chiquitos Rafting
+        </p>
+        <nav class="socialmedia">
+            <a href="https://www.facebook.com/">
+                <img src="images/facebook-logo.jpg" alt="Facebook">
+            </a>
+            <a href="https://www.linkedin.com/login/">
+                <img src="images/linkedin-logo.jpg" alt="Linkedin">
+            </a>
+            <a href="https://www.instagram.com/">
+                <img src="images/instagram-logo.jpg" alt="Instagram">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>
