@@ -275,7 +275,8 @@ footer p {
 
 .contact-container button:hover,
 .newsletter button:hover,
-.trip-inv a:hover {
+.trip-inv a:hover,
+.contact-inv a:hover {
     background-color: var(--primary-color);
 }
 
